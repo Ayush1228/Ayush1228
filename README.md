@@ -18,6 +18,21 @@ Here are some ideas to get you started:
 
 - 👯 I’m looking to collaborate on **AWS**
 - 🤔 I’m looking for help with **Software Development**
-- 💬 Ask me about 
+- 💬 Ask me about **HTML**,**CSS**,**JavaScript**,**react**
 -->
 - 📫 How to reach me: email - ayushkr187@gmail.com
+
+  # Tools and Technology:
+
+  **Programmimg Language** Java,SQL,C,JavaScript,Python
+  **Front-End** HTML,CSS,JS,reactjs
+  **Back-End**  Node.js ,express.js,Spring Boot
+  **Databases** MySQL,MongoDB
+  **Tools**  VS Code, Intellij Idea, Git, ApexCharts, Chrome DevTools,PostMan
+
+# Connect with me
+![LinkedIn](https://www.linkedin.com/in/ayush-kumar-00ba45304)
+![Email](ayushkr187@gmail.com)
+
+
+
