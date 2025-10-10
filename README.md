@@ -31,7 +31,7 @@ Here are some ideas to get you started:
   **Tools**  VS Code, Intellij Idea, Git, ApexCharts, Chrome DevTools,PostMan
 
 # Connect with me
-[LinkedIn](https://www.linkedin.com/in/ayush-kumar)
+[LinkedIn](https://www.linkedin.com/in/ayush-kumar-00ba45304/)
 
 [Email](ayushkr187@gmail.com)
 
