@@ -13,15 +13,11 @@
 -->
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on Data Science & Machine Learning
-- 🌱 I’m currently learning Machine Learning ,  Deep learning etc;
-<!--
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
+- 🔭 I’m currently working on **Full Stack Development**
+- 🌱 I’m currently learning **Spring Boot**
+
+- 👯 I’m looking to collaborate on **AWS**
+- 🤔 I’m looking for help with **Software Development**
+- 💬 Ask me about 
 -->
 - 📫 How to reach me: email - ayushkr187@gmail.com
-<!--
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
