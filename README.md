@@ -1,5 +1,6 @@
 #👋 Hi! I’m Ayush Kumar, a **Full Stack Developer** passionate about building practical and engaging web applications. I’ve worked on projects like a **Budget Tracker** to help users manage finances and a **Health & Habit Tracker** to promote wellness and productivity. I love turning ideas into functional solutions using **React**, **Node.js**, and **MongoDB**, and I enjoy exploring open-source projects and experimenting with new technologies. Let’s create something amazing together! 🚀
 
+<!--
 # GitHub Stats
 ![ststs1](https://github-readme-stats.vercel.app/api/?username=Ayush1228)
 
@@ -11,7 +12,7 @@
 <!--
 **Ayush1228/Ayush1228** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
-Here are some ideas to get you started:
+# Here are some ideas to get you started:
 
 - 🔭 I’m currently working on **Full Stack Development**
 - 🌱 I’m currently learning **Spring Boot**
@@ -22,7 +23,7 @@ Here are some ideas to get you started:
 -->
 - 📫 How to reach me: email - ayushkr187@gmail.com
 
-  # Tools and Technology:
+# Tools and Technology:
 
   **Programmimg Language** Java,SQL,C,JavaScript,Python
   **Front-End** HTML,CSS,JS,reactjs
